@@ -305,21 +305,6 @@
     ]
   },
   {
-    "code": "3059",
-    "name": "3059 ヒラキ",
-    "market": "東証",
-    "div_month1": 3,
-    "div_month2": 9,
-    "div_amount": 20,
-    "yutai_month1": 3,
-    "yutai_month2": "-",
-    "yutai_content": "2,000円相当の自社買物券",
-    "acquisition_price": 910.0,
-    "buy_dates": [
-      "2024-12-16"
-    ]
-  },
-  {
     "code": "3154",
     "name": "3154 メディアスホールディングス",
     "market": "東証",
@@ -374,9 +359,9 @@
     "yutai_month1": 3,
     "yutai_month2": "-",
     "yutai_content": "優待ポイント付与",
-    "acquisition_price": 144.0,
+    "acquisition_price": 75.0,
     "buy_dates": [
-      "2026-08-24"
+      "2026-12-15"
     ]
   },
   {
@@ -480,7 +465,7 @@
     "div_amount": null,
     "yutai_month1": 3,
     "yutai_month2": 9,
-    "yutai_content": "優待券",
+    "yutai_content": "1.5カ月分重なる　優待券　6/15～1/30 , 12/10～7/31 　",
     "acquisition_price": 173.0,
     "buy_dates": [
       "2024-03-25"
@@ -1090,6 +1075,21 @@
     ]
   },
   {
+    "code": "7599",
+    "name": "7599 ＩＤＯＭ",
+    "market": "東証",
+    "div_month1": 2,
+    "div_month2": 8,
+    "div_amount": 43.019999999999996,
+    "yutai_month1": 2,
+    "yutai_month2": 8,
+    "yutai_content": "｢デジタルギフト｣",
+    "acquisition_price": 890.0,
+    "buy_dates": [
+      "2026-12-14"
+    ]
+  },
+  {
     "code": "7603",
     "name": "7603 ジーイエット",
     "market": "東証",
@@ -1198,21 +1198,6 @@
     ]
   },
   {
-    "code": "7962",
-    "name": "7962 キングジム",
-    "market": "東証",
-    "div_month1": 6,
-    "div_month2": 12,
-    "div_amount": 14,
-    "yutai_month1": 6,
-    "yutai_month2": "-",
-    "yutai_content": "株主優待クーポン1枚",
-    "acquisition_price": 851.0,
-    "buy_dates": [
-      "2024-11-25"
-    ]
-  },
-  {
     "code": "8013",
     "name": "8013 ナイガイ",
     "market": "東証",
@@ -1267,7 +1252,7 @@
     "div_amount": 44,
     "yutai_month1": 3,
     "yutai_month2": 9,
-    "yutai_content": "優待割引券（1000円）",
+    "yutai_content": "年末重なる　7/1～12/31　12/1～6/30　優待割引券（1000円）",
     "acquisition_price": 1300.0,
     "buy_dates": [
       "2021-06-11"
@@ -1286,21 +1271,6 @@
     "acquisition_price": 308.0,
     "buy_dates": [
       "2024-08-07"
-    ]
-  },
-  {
-    "code": "8624",
-    "name": "8624 いちよし",
-    "market": "東証",
-    "div_month1": 3,
-    "div_month2": 9,
-    "div_amount": 34,
-    "yutai_month1": 9,
-    "yutai_month2": null,
-    "yutai_content": "自社オリジナルカレンダー",
-    "acquisition_price": 1713.0,
-    "buy_dates": [
-      "2026-09-04"
     ]
   },
   {
