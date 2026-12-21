@@ -107,6 +107,22 @@
     ]
   },
   {
+    "code": "247A",
+    "name": "247A Ａｉロボティクス",
+    "market": "東証",
+    "div_month1": 3,
+    "div_month2": null,
+    "div_amount": 0,
+    "yutai_month1": 3,
+    "yutai_month2": 9,
+    "yutai_content": "8,100円相当の自社商品（化粧品）",
+    "acquisition_price": 338.0,
+    "buy_dates": [
+      "2026-04-27",
+      "2026-12-18"
+    ]
+  },
+  {
     "code": "2499",
     "name": "2499 日本和装",
     "market": "東証",
@@ -496,10 +512,10 @@
     "yutai_month1": 9,
     "yutai_month2": "-",
     "yutai_content": "(1)自社商品（化粧品）",
-    "acquisition_price": 459.4,
+    "acquisition_price": 297.0,
     "buy_dates": [
       "2024-08-05",
-      "2026-02-04"
+      "2026-12-17"
     ]
   },
   {
@@ -618,7 +634,7 @@
     "yutai_month1": 3,
     "yutai_month2": 9,
     "yutai_content": "7,500円相当のＱＵＯカード",
-    "acquisition_price": 409.0,
+    "acquisition_price": 409.1,
     "buy_dates": [
       "2025-03-12",
       "2025-12-19"
@@ -858,22 +874,6 @@
     ]
   },
   {
-    "code": "6630",
-    "name": "6630 ヤーマン",
-    "market": "東証",
-    "div_month1": 12,
-    "div_month2": 9,
-    "div_amount": 8.5,
-    "yutai_month1": 12,
-    "yutai_month2": "-",
-    "yutai_content": "自社商品セット等",
-    "acquisition_price": 758.8,
-    "buy_dates": [
-      "2023-12-18",
-      "2025-10-14"
-    ]
-  },
-  {
     "code": "6927",
     "name": "6927 ヘリオス　テクノ　ホールディング",
     "market": "東証",
@@ -1099,10 +1099,10 @@
     "yutai_month1": 2,
     "yutai_month2": 8,
     "yutai_content": "優待券（1,000円）",
-    "acquisition_price": 193.3,
+    "acquisition_price": 19.0,
     "buy_dates": [
-      "2025-10-27",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-17"
     ]
   },
   {
@@ -1198,6 +1198,22 @@
     ]
   },
   {
+    "code": "7962",
+    "name": "7962 キングジム",
+    "market": "東証",
+    "div_month1": 6,
+    "div_month2": 12,
+    "div_amount": 14,
+    "yutai_month1": 6,
+    "yutai_month2": "-",
+    "yutai_content": "株主優待クーポン1枚",
+    "acquisition_price": 731.0,
+    "buy_dates": [
+      "2026-12-14",
+      "2026-12-17"
+    ]
+  },
+  {
     "code": "8013",
     "name": "8013 ナイガイ",
     "market": "東証",
@@ -1271,6 +1287,21 @@
     "acquisition_price": 308.0,
     "buy_dates": [
       "2024-08-07"
+    ]
+  },
+  {
+    "code": "8624",
+    "name": "8624 いちよし",
+    "market": "東証",
+    "div_month1": 3,
+    "div_month2": 9,
+    "div_amount": 34,
+    "yutai_month1": 9,
+    "yutai_month2": null,
+    "yutai_content": "自社オリジナルカレンダー",
+    "acquisition_price": 1331.0,
+    "buy_dates": [
+      "2026-12-17"
     ]
   },
   {
